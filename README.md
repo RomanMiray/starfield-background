@@ -16,7 +16,6 @@
 
 
 <p align="center">
-  <a href="#-live-demo">Live Demo</a> ·
   <a href="#-features">Features</a> ·
   <a href="#-installation">Installation</a> ·
   <a href="#%EF%B8%8F-customization">Customization</a> ·
