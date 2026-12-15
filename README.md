@@ -1,6 +1,6 @@
-<p align="center">
-#  Starfield Background
-</p>
+<h1 align="center">
+  Starfield Background
+</h1>
 <p align="center">
   <strong>A beautiful animated universe for your website.</strong>
   <br />
