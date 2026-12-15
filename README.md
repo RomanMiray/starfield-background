@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="YOUR_LIVE_DEMO_URL">
+  <a href="https://romanmiray.github.io/starfield-background/">
     <img src="https://img.shields.io/badge/Explore%20Live%20Demo-8b5cf6?style=for-the-badge" alt="Live Demo" />
   </a>
 </p>
