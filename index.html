@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Starfield Background</title>
+  <link rel="stylesheet" href="css/background.css">
+  <link rel="stylesheet" href="css/demo.css">
+</head>
+<body>
+  <main class="demo">
+    <h1>Starfield Background</h1>
+    <p>Animated stars and nebulae on a full-screen canvas.</p>
+  </main>
+  <aside class="control-panel" aria-label="Background settings">
+    <div class="panel-heading">
+      <div>
+        <span class="eyebrow">Live controls</span>
+        <h2>Starfield</h2>
+      </div>
+      <button type="button" data-reset>Reset</button>
+    </div>
+
+    <label class="control">
+      <span><b>Stars</b><output data-value-for="starCount"></output></span>
+      <input type="range" min="0" max="3200" step="1" data-setting="starCount" data-unit="">
+    </label>
+
+    <label class="control">
+      <span><b>Galaxies</b><output data-value-for="nebulaCount"></output></span>
+      <input type="range" min="0" max="20" step="1" data-setting="nebulaCount" data-unit="">
+    </label>
+
+    <label class="control">
+      <span><b>Nebula brightness</b><output data-value-for="nebulaBrightness"></output></span>
+      <input type="range" min="0" max="2" step="0.1" data-setting="nebulaBrightness" data-unit="x">
+    </label>
+
+    <label class="control">
+      <span><b>Star speed</b><output data-value-for="starSpeed"></output></span>
+      <input type="range" min="0" max="3" step="0.1" data-setting="starSpeed" data-unit="x">
+    </label>
+
+    <label class="control">
+      <span><b>Star thickness</b><output data-value-for="starSize"></output></span>
+      <input type="range" min="0.3" max="3" step="0.1" data-setting="starSize" data-unit="x">
+    </label>
+
+    <label class="control">
+      <span><b>Star brightness</b><output data-value-for="starBrightness"></output></span>
+      <input type="range" min="0" max="2" step="0.1" data-setting="starBrightness" data-unit="x">
+    </label>
+
+    <label class="control">
+      <span><b>Twinkle speed</b><output data-value-for="twinkleSpeed"></output></span>
+      <input type="range" min="0" max="3" step="0.1" data-setting="twinkleSpeed" data-unit="x">
+    </label>
+  </aside>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
