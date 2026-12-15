@@ -30,14 +30,15 @@ The background is customizable, allowing you to adjust its appearance and animat
 
 No two configurations need to look the same. Create your own universe.
 
+<p align="center">
 <img width="459" height="324" alt="Screen Recording 2026-12-15 at 18 53 04_2" src="https://github.com/user-attachments/assets/3cbad90d-11a1-42c4-b041-4c6ba00d4aae" />
-
+</p>
 
 ### 🎛️ Settings Panel
 
 <p align="center">
-  <!-- TODO: Replace with your actual screenshot -->
-  <img src="assets/settings-preview.png" alt="Starfield Background customization panel" width="100%" />
+  <img width="289" height="453" alt="Screenshot 2026-12-15 at 19 13 32" src="https://github.com/user-attachments/assets/69cf899b-98a7-419b-9f36-d53ce97371f0" />
+
 </p>
 
 <p align="center">
