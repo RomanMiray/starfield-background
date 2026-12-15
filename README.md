@@ -64,8 +64,6 @@ Experience the animated starfield directly in your browser.
 
 The live demo allows you to experiment with different settings, adjust the appearance of the universe, and see your changes instantly.
 
-> **Note:** Replace `YOUR_LIVE_DEMO_URL` with your deployed website URL when it becomes available.
-
 ## ✨ Features
 
 - 🌟 **Animated Starfield** — A dynamic environment filled with floating stars.
@@ -231,7 +229,7 @@ starfield-background/
 └── README.md
 ```
 
-The `assets/` directory is an optional location for your future screenshots and animated previews.
+The `assets/` directory is an optional location with screenshots and animated previews.
 
 ## 💡 Use Cases
 
@@ -270,20 +268,6 @@ For smoother animation:
 - Test different configurations on your target devices.
 
 The best configuration depends on your device and the visual complexity you want to achieve.
-
-## 🗺️ Roadmap
-
-Some ideas for future improvements:
-
-- [ ] Publish a live interactive demo.
-- [ ] Add animated GIF and screenshot previews.
-- [ ] Add more customization options.
-- [ ] Introduce additional cosmic visual effects.
-- [ ] Improve mobile responsiveness.
-- [ ] Add more background presets.
-- [ ] Explore additional color themes.
-- [ ] Improve performance and rendering efficiency.
-- [ ] Provide integration examples for other websites.
 
 Have an idea? Feel free to open an issue or suggest a feature!
 
@@ -326,12 +310,6 @@ Feel free to open an issue:
 [GitHub Issues](https://github.com/RomanMiray/starfield-background/issues)
 
 Feedback and suggestions are always appreciated!
-
-## 📄 License
-
-No license information has been specified yet.
-
-Please check this repository for license updates before using or redistributing the project.
 
 ## ⭐ Support
 
