@@ -1,6 +1,6 @@
-
-# ✦ Starfield Background
-
+<p align="center">
+#  Starfield Background
+</p>
 <p align="center">
   <strong>A beautiful animated universe for your website.</strong>
   <br />
