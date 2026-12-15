@@ -55,20 +55,6 @@ No two configurations need to look the same. Create your own universe.
 | Star Brightness | Controls star brightness | 0 | 2 |
 | Twinkle Speed | Controls the speed of star twinkling | 0 | 3 |
 
-## ⚙️ Configuration
-
-The interactive controls are connected to the following settings:
-
-| Setting Key | Description | Default |
-|---|---|---|
-| `starCount` | Number of stars | Project default |
-| `nebulaCount` | Number of galaxies / nebulae | Project default |
-| `nebulaBrightness` | Nebula brightness multiplier | Project default |
-| `starSpeed` | Star movement speed multiplier | Project default |
-| `starSize` | Star thickness multiplier | Project default |
-| `starBrightness` | Star brightness multiplier | Project default |
-| `twinkleSpeed` | Twinkling speed multiplier | Project default |
-
 > Default values are initialized by the project itself. The table intentionally avoids guessing their exact values.
 
 ## 🛠️ Built With
