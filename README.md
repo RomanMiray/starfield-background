@@ -43,26 +43,6 @@ No two configurations need to look the same. Create your own universe.
 
 <em>Customize your starfield in real time.</em>
 
-## ✨ Features
-
-- 🌟 **Animated Starfield** — A dynamic environment filled with floating stars.
-- 🌌 **Galaxies & Nebulae** — Add atmospheric cosmic elements to your background.
-- 🎨 **Real-time Customization** — Adjust visual parameters using interactive controls.
-- ⚡ **Adjustable Star Density** — Control the number of stars displayed on the screen.
-- 💫 **Star Twinkling** — Customize the speed of the stars' twinkling animation.
-- 🔆 **Brightness Control** — Fine-tune the brightness of stars and nebulae.
-- 🏎️ **Animation Speed** — Control how quickly stars move through space.
-- 📏 **Star Size Control** — Change the thickness and appearance of stars.
-- 🎛️ **Interactive Settings Panel** — Experiment with different combinations of settings.
-- ♻️ **Reset to Defaults** — Restore the original configuration with one click.
-- 🖥️ **Full-screen Canvas** — Designed as an immersive background experience.
-
-## 🎛️ Customization
-
-Starfield Background includes an interactive settings panel that lets you customize the appearance of your space environment.
-
-All available controls can be adjusted in real time.
-
 ### Available Settings
 
 | Setting | Description | Minimum | Maximum |
@@ -74,93 +54,6 @@ All available controls can be adjusted in real time.
 | Star Thickness | Controls the visual size of stars | 0.3 | 3 |
 | Star Brightness | Controls star brightness | 0 | 2 |
 | Twinkle Speed | Controls the speed of star twinkling | 0 | 3 |
-
-### Settings Explained
-
-**Stars**
-
-Controls the number of stars rendered in the background. Increase the value for a denser night sky or decrease it for a more minimal atmosphere.
-
-**Galaxies**
-
-Controls the number of visible galaxies and nebulae. Set it to zero for a cleaner starfield.
-
-**Nebula Brightness**
-
-Adjusts the intensity of the glowing cosmic clouds.
-
-**Star Speed**
-
-Controls how quickly stars move through space. Lower values create a calmer atmosphere, while higher values produce more dynamic movement.
-
-**Star Thickness**
-
-Changes the visual size of individual stars.
-
-**Star Brightness**
-
-Adjusts the overall brightness of the stars.
-
-**Twinkle Speed**
-
-Controls how quickly stars change their brightness during the twinkling animation.
-
-### Reset Settings
-
-Want to start over?
-
-Use the **Reset** button in the settings panel to restore the default configuration.
-
-## 📦 Installation
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/RomanMiray/starfield-background.git
-```
-
-### 2. Navigate to the project directory
-
-```bash
-cd starfield-background
-```
-
-### 3. Run the project
-
-You can use a local development server.
-
-For example, with Python:
-
-```bash
-python -m http.server 8000
-```
-
-Then open the following address in your browser:
-
-```text
-http://localhost:8000
-```
-
-You can also use an editor extension that provides a local development server.
-
-> Since the project uses JavaScript ES modules, use a local HTTP server instead of opening `index.html` directly through the `file://` protocol.
-
-## 🖥️ Usage
-
-After starting the project, the animated starfield will appear in the browser.
-
-The demo includes an interactive settings panel where you can:
-
-1. Adjust the number of stars.
-2. Change the number of galaxies.
-3. Modify nebula brightness.
-4. Control star movement speed.
-5. Change star thickness.
-6. Adjust star brightness.
-7. Modify twinkling speed.
-8. Reset all settings to their defaults.
-
-Experiment with different combinations to create your preferred cosmic atmosphere.
 
 ## ⚙️ Configuration
 
