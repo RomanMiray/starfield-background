@@ -187,41 +187,6 @@ The project uses web technologies:
 - **JavaScript** — Animation logic and interactive controls.
 - **HTML Canvas** — Rendering the animated background.
 
-## 📁 Project Structure
-
-```text
-starfield-background/
-│
-├── css/
-│   ├── background.css
-│   └── demo.css
-│
-├── js/
-│   └── main.js
-│
-├── assets/
-│   ├── starfield-demo.gif
-│   ├── preview.png
-│   └── settings-preview.png
-│
-├── index.html
-└── README.md
-```
-
-The `assets/` directory is an optional location with screenshots and animated previews.
-
-## 💡 Use Cases
-
-Starfield Background can be used as a visual element in many types of websites:
-
-- 🌐 Personal websites and portfolios.
-- 💻 Developer landing pages.
-- 🚀 Startup and technology websites.
-- 🎮 Gaming websites and interfaces.
-- 🎨 Creative experiments and interactive projects.
-- 🌌 Space-themed websites.
-- 📱 Custom web experiences.
-
 ## 📱 Browser Compatibility
 
 The project is intended for modern browsers that support HTML5 Canvas and JavaScript ES modules.
@@ -232,8 +197,6 @@ Recommended browsers:
 - Mozilla Firefox
 - Microsoft Edge
 - Safari
-
-Actual compatibility and performance may vary depending on the device and browser.
 
 ## ⚡ Performance
 
@@ -247,63 +210,3 @@ For smoother animation:
 - Test different configurations on your target devices.
 
 The best configuration depends on your device and the visual complexity you want to achieve.
-
-Have an idea? Feel free to open an issue or suggest a feature!
-
-## 🤝 Contributing
-
-Contributions, suggestions, and ideas are welcome!
-
-If you would like to improve Starfield Background:
-
-1. Fork the repository.
-2. Create a new branch:
-
-   ```bash
-   git checkout -b feature/your-feature
-   ```
-
-3. Make your changes.
-4. Commit your changes:
-
-   ```bash
-   git commit -m "Add: your feature"
-   ```
-
-5. Push your branch:
-
-   ```bash
-   git push origin feature/your-feature
-   ```
-
-6. Open a Pull Request.
-
-Please make sure your changes are tested before submitting a Pull Request.
-
-## 🐛 Issues & Feedback
-
-Found a bug or have an idea for improvement?
-
-Feel free to open an issue:
-
-[GitHub Issues](https://github.com/RomanMiray/starfield-background/issues)
-
-Feedback and suggestions are always appreciated!
-
-## ⭐ Support
-
-If you find Starfield Background interesting or useful, consider giving the repository a star!
-
-It helps the project gain visibility and motivates further development.
-
-<p align="center">
-  <br />
-  <strong>Made with curiosity and a little love for the universe. ✦</strong>
-  <br />
-  <br />
-  <a href="https://github.com/RomanMiray">
-    <strong>RomanMiray</strong>
-  </a>
-  <br />
-  <sub>Explore the universe, one star at a time.</sub>
-</p>
