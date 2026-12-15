@@ -9,6 +9,13 @@
 </p>
 
 <p align="center">
+  <a href="YOUR_LIVE_DEMO_URL">
+    <img src="https://img.shields.io/badge/Explore%20Live%20Demo-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" />
+  </a>
+</p>
+
+
+<p align="center">
   <a href="#-live-demo">Live Demo</a> ·
   <a href="#-features">Features</a> ·
   <a href="#-installation">Installation</a> ·
@@ -34,23 +41,9 @@ No two configurations need to look the same. Create your own universe.
 
 ### 🎛️ Settings Panel
 
-  <img width="289" height="453" alt="Screenshot 2026-12-15 at 19 13 32" src="https://github.com/user-attachments/assets/69cf899b-98a7-419b-9f36-d53ce97371f0" />
+<img width="289" height="453" alt="Screenshot 2026-12-15 at 19 13 32" src="https://github.com/user-attachments/assets/69cf899b-98a7-419b-9f36-d53ce97371f0" />
 
-<p align="center">
-  <em>Customize your starfield in real time.</em>
-</p>
-
-## 🚀 Live Demo
-
-<p align="center">
-  <a href="YOUR_LIVE_DEMO_URL">
-    <img src="https://img.shields.io/badge/Explore%20Live%20Demo-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" />
-  </a>
-</p>
-
-Experience the animated starfield directly in your browser.
-
-The live demo allows you to experiment with different settings, adjust the appearance of the universe, and see your changes instantly.
+<em>Customize your starfield in real time.</em>
 
 ## ✨ Features
 
