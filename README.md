@@ -9,19 +9,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RomanMiray/starfield-background">
-    <img src="https://img.shields.io/github/stars/RomanMiray/starfield-background?style=for-the-badge&color=8b5cf6" alt="GitHub Stars" />
-  </a>
-  <a href="https://github.com/RomanMiray/starfield-background/network/members">
-    <img src="https://img.shields.io/github/forks/RomanMiray/starfield-background?style=for-the-badge&color=6366f1" alt="GitHub Forks" />
-  </a>
-  <a href="https://github.com/RomanMiray/starfield-background/issues">
-    <img src="https://img.shields.io/github/issues/RomanMiray/starfield-background?style=for-the-badge&color=ec4899" alt="GitHub Issues" />
-  </a>
-  <img src="https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge" alt="Project Status" />
-</p>
-
-<p align="center">
   <a href="#-live-demo">Live Demo</a> ·
   <a href="#-features">Features</a> ·
   <a href="#-installation">Installation</a> ·
