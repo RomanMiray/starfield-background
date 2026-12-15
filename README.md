@@ -30,16 +30,8 @@ The background is customizable, allowing you to adjust its appearance and animat
 
 No two configurations need to look the same. Create your own universe.
 
-## ✨ Preview
+<img width="459" height="324" alt="Screen Recording 2026-12-15 at 18 53 04_2" src="https://github.com/user-attachments/assets/3cbad90d-11a1-42c4-b041-4c6ba00d4aae" />
 
-<p align="center">
-  <!-- TODO: Replace with your actual GIF -->
-  <img src="assets/starfield-demo.gif" alt="Starfield Background animation preview" width="100%" />
-</p>
-
-<p align="center">
-  <em>Animated preview coming soon.</em>
-</p>
 
 ### 🎛️ Settings Panel
 
