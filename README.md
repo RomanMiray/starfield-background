@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="YOUR_LIVE_DEMO_URL">
-    <img src="https://img.shields.io/badge/Explore%20Live%20Demo-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" />
+    <img src="https://img.shields.io/badge/Explore%20Live%20Demo-8b5cf6?style=for-the-badge" alt="Live Demo" />
   </a>
 </p>
 
